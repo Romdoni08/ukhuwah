@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UKHUWAH | Media Pembelajaran PAI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" onclick="showPage('home')">
+                <span class="logo-icon">☪</span>
+                UKHUWAH
+            </a>
+
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" onclick="showPage('home')">Beranda</a></li>
+                <li><a href="#" onclick="showPage('tujuan')">Tujuan</a></li>
+                <li><a href="#" onclick="showPage('materi')">Materi</a></li>
+                <li><a href="#" onclick="showPage('studi')">Studi Kasus</a></li>
+                <li><a href="#" onclick="showPage('kuis')">Kuis</a></li>
+                <li><a href="#" onclick="showPage('refleksi')">Refleksi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- HALAMAN BERANDA -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <span class="hero-label">MEDIA PEMBELAJARAN INTERAKTIF PAI</span>
+                    <h1>Menghindari Gibah dan Membiasakan <span>Tabayyun</span></h1>
+                    <p>
+                        Mari menjaga lisan, menyaring informasi, dan membangun
+                        ukhuwah Islamiyah dalam kehidupan sehari-hari.
+                    </p>
+                    <button class="btn-primary" onclick="showPage('tujuan')">
+                        Mulai Belajar <span>→</span>
+                    </button>
+                </div>
+
+                <div class="hero-image">
+                    <div class="hero-circle">
+                        <div class="hero-symbol">☪</div>
+                        <div class="hero-decoration">✦</div>
+                        <div class="hero-decoration second">✧</div>
+                    </div>
+                    <div class="floating-card">
+                        <span>🌿</span>
+                        <div>
+                            <strong>Jaga Lisan</strong>
+                            <small>Jaga Persaudaraan</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-section">
+                <span class="quote-icon">❝</span>
+                <h2>Jaga Lisan, Jaga Hati, Jaga Ukhuwah</h2>
+                <p>
+                    "Sebaik-baik manusia adalah yang paling bermanfaat
+                    bagi manusia lainnya."
+                </p>
+                <span class="quote-source">Pesan Motivasi Pembelajaran</span>
+            </div>
+
+            <div class="section-container">
+                <div class="section-heading">
+                    <span class="section-label">APA YANG AKAN DIPELAJARI?</span>
+                    <h2>Jelajahi Pembelajaran</h2>
+                    <p>Pelajari materi melalui menu pembelajaran berikut.</p>
+                </div>
+
+                <div class="feature-grid">
+                    <div class="feature-card" onclick="showPage('materi')">
+                        <div class="feature-icon green">📖</div>
+                        <h3>Materi Pembelajaran</h3>
+                        <p>Pelajari pengertian, dalil, dan contoh gibah serta tabayyun.</p>
+                        <span class="card-link">Pelajari →</span>
+                    </div>
+
+                    <div class="feature-card" onclick="showPage('studi')">
+                        <div class="feature-icon gold">💡</div>
+                        <h3>Studi Kasus</h3>
+                        <p>Latih kemampuan mengambil keputusan dalam situasi sehari-hari.</p>
+                        <span class="card-link">Mulai →</span>
+                    </div>
+
+                    <div class="feature-card" onclick="showPage('kuis')">
+                        <div class="feature-icon blue">✍️</div>
+                        <h3>Kuis Interaktif</h3>
+                        <p>Uji pemahamanmu melalui 10 soal pilihan ganda.</p>
+                        <span class="card-link">Kerjakan →</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TUJUAN PEMBELAJARAN -->
+        <section id="tujuan" class="page">
+            <div class="page-header">
+                <span class="section-label">PEMBELAJARAN PAI</span>
+                <h1>Tujuan Pembelajaran</h1>
+                <p>Kompetensi yang diharapkan setelah mempelajari materi UKHUWAH.</p>
+            </div>
+
+            <div class="content-container">
+                <div class="content-card">
+                    <h2>🎯 Setelah pembelajaran, siswa mampu:</h2>
+                    <div class="objective-list">
+                        <div class="objective-item">
+                            <span>01</span>
+                            <p>Menjelaskan pengertian gibah dan tabayyun dengan benar.</p>
+                        </div>
+                        <div class="objective-item">
+                            <span>02</span>
+                            <p>Mengidentifikasi dalil Al-Qur'an tentang larangan gibah dan pentingnya tabayyun.</p>
+                        </div>
+                        <div class="objective-item">
+                            <span>03</span>
+                            <p>Menjelaskan dampak negatif gibah dalam kehidupan sehari-hari.</p>
+                        </div>
+                        <div class="objective-item">
+                            <span>04</span>
+                            <p>Menganalisis contoh perilaku gibah dan tabayyun di lingkungan sekolah dan masyarakat.</p>
+                        </div>
+                        <div class="objective-item">
+                            <span>05</span>
+                            <p>Membiasakan perilaku menjaga lisan dan memeriksa kebenaran informasi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-primary" onclick="showPage('materi')">
+                    Lanjut ke Materi →
+                </button>
+            </div>
+        </section>
+
+        <!-- MATERI PEMBELAJARAN -->
+        <section id="materi" class="page">
+            <div class="page-header">
+                <span class="section-label">MATERI PEMBELAJARAN</span>
+                <h1>Mengenal Gibah dan Tabayyun</h1>
+                <p>Pahami materi dan terapkan dalam kehidupan sehari-hari.</p>
+            </div>
+
+            <div class="content-container">
+
+                <div class="content-card">
+                    <span class="material-number">MATERI 01</span>
+                    <h2>🌿 Pengertian Gibah</h2>
+                    <p>
+                        Gibah adalah membicarakan sesuatu tentang orang lain
+                        yang tidak disukainya apabila ia mendengarnya,
+                        meskipun hal yang dibicarakan tersebut benar.
+                    </p>
+                    <div class="example-box">
+                        <strong>Contoh Gibah:</strong>
+                        <p>
+                            Sekelompok siswa membicarakan kekurangan salah satu
+                            temannya ketika teman tersebut tidak berada di tempat.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <span class="material-number">DALIL AL-QUR'AN</span>
+                    <h2>📖 QS. Al-Hujurat Ayat 12</h2>
+                    <div class="arabic">
+                        يَا أَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِنَ الظَّنِّ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ وَلَا تَجَسَّسُوا وَلَا يَغْتَبْ بَعْضُكُمْ بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَنْ يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ ۚ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ تَوَّابٌ رَحِيمٌ
+                    </div>
+                    <div class="translation">
+                        <strong>Artinya:</strong>
+                        "Wahai orang-orang yang beriman! Jauhilah banyak dari
+                        prasangka, sesungguhnya sebagian prasangka itu dosa.
+                        Janganlah mencari-cari kesalahan orang lain dan
+                        janganlah ada di antara kamu yang menggunjing sebagian
+                        yang lain. Apakah ada di antara kamu yang suka memakan
+                        daging saudaranya yang sudah mati? Tentu kamu merasa
+                        jijik. Bertakwalah kepada Allah, sesungguhnya Allah
+                        Maha Penerima Tobat, Maha Penyayang."
+                        <br><br>
+                        <strong>(QS. Al-Hujurat: 12)</strong>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>⚠️ Dampak Negatif Gibah</h2>
+                    <div class="impact-grid">
+                        <div class="impact-item">💔<br>Merusak persaudaraan</div>
+                        <div class="impact-item">😔<br>Menyakiti perasaan</div>
+                        <div class="impact-item">⚡<br>Menimbulkan permusuhan</div>
+                        <div class="impact-item">🔒<br>Menghilangkan kepercayaan</div>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <span class="material-number">MATERI 02</span>
+                    <h2>🔎 Pengertian Tabayyun</h2>
+                    <p>
+                        Tabayyun adalah sikap mencari kejelasan, memeriksa,
+                        dan memastikan kebenaran suatu informasi sebelum
+                        mempercayai atau menyebarkannya.
+                    </p>
+
+                    <div class="example-box">
+                        <strong>Contoh Tabayyun:</strong>
+                        <p>
+                            Ketika menerima berita tentang teman melalui
+                            media sosial, kita tidak langsung mempercayainya.
+                            Kita memeriksa sumber informasi dan memastikan
+                            kebenarannya terlebih dahulu.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <span class="material-number">DALIL AL-QUR'AN</span>
+                    <h2>📖 QS. Al-Hujurat Ayat 6</h2>
+                    <div class="arabic">
+                        يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ
+                    </div>
+                    <div class="translation">
+                        <strong>Artinya:</strong>
+                        "Wahai orang-orang yang beriman! Jika seseorang yang
+                        fasik datang kepadamu membawa suatu berita, maka
+                        telitilah kebenarannya, agar kamu tidak mencelakakan
+                        suatu kaum karena kebodohan (kecerobohan), yang
+                        akhirnya kamu menyesali perbuatanmu itu."
+                        <br><br>
+                        <strong>(QS. Al-Hujurat: 6)</strong>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>✅ Cara Membiasakan Tabayyun</h2>
+                    <div class="objective-list">
+                        <div class="objective-item">
+                            <span>01</span>
+                            <p>Memeriksa sumber informasi.</p>
+                        </div>
+                        <div class="objective-item">
+                            <span>02</span>
+                            <p>Tidak langsung mempercayai berita yang belum jelas.</p>
+                        </div>
+                        <div class="objective-item">
+                            <span>03</span>
+                            <p>Bertanya kepada pihak terkait dengan sopan.</p>
+                        </div>
+                        <div class="objective-item">
+                            <span>04</span>
+                            <p>Tidak menyebarkan berita yang belum terbukti kebenarannya.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison">
+                    <h2>Gibah vs Tabayyun</h2>
+                    <div class="comparison-grid">
+                        <div class="comparison-item bad">
+                            <h3>❌ GIBAH</h3>
+                            <p>Membicarakan keburukan orang lain.</p>
+                            <p>Merusak hubungan persaudaraan.</p>
+                            <p>Menyebarkan pembicaraan yang menyakiti.</p>
+                        </div>
+                        <div class="comparison-item good">
+                            <h3>✅ TABAYYUN</h3>
+                            <p>Memeriksa kebenaran informasi.</p>
+                            <p>Menjaga hubungan persaudaraan.</p>
+                            <p>Mencegah kesalahpahaman.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-primary" onclick="showPage('studi')">
+                    Lanjut ke Studi Kasus →
+                </button>
+            </div>
+        </section>
+
+        <!-- STUDI KASUS -->
+        <section id="studi" class="page">
+            <div class="page-header">
+                <span class="section-label">BELAJAR DARI KEHIDUPAN</span>
+                <h1>Studi Kasus Interaktif</h1>
+                <p>Pilih tindakan yang paling tepat berdasarkan ajaran Islam.</p>
+            </div>
+
+            <div class="content-container">
+                <div id="caseContainer"></div>
+                <div class="case-navigation">
+                    <button class="btn-outline" id="prevCase" onclick="changeCase(-1)">← Sebelumnya</button>
+                    <span id="caseProgress">1 / 3</span>
+                    <button class="btn-primary" id="nextCase" onclick="changeCase(1)">Selanjutnya →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- KUIS -->
+        <section id="kuis" class="page">
+            <div class="page-header">
+                <span class="section-label">UJI PEMAHAMAN</span>
+                <h1>Kuis Interaktif</h1>
+                <p>Jawablah 10 soal berikut untuk mengukur pemahamanmu.</p>
+            </div>
+
+            <div class="content-container">
+                <div class="quiz-card" id="quizContainer">
+                    <div class="quiz-top">
+                        <span id="questionNumber">SOAL 1 DARI 10</span>
+                        <span id="scoreLabel">Skor: 0</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div id="progressFill"></div>
+                    </div>
+
+                    <h2 id="questionText"></h2>
+                    <div id="answerOptions"></div>
+
+                    <div id="quizFeedback"></div>
+
+                    <button class="btn-primary quiz-next" id="nextQuestion" onclick="nextQuiz()" disabled>
+                        Jawaban Selanjutnya →
+                    </button>
+                </div>
+
+                <div class="result-card" id="resultCard" style="display:none;">
+                    <div class="result-icon">🏆</div>
+                    <h2>Kuis Selesai!</h2>
+                    <p>Terima kasih sudah menyelesaikan kuis UKHUWAH.</p>
+                    <div class="final-score" id="finalScore">0</div>
+                    <p id="resultMessage"></p>
+                    <button class="btn-primary" onclick="restartQuiz()">Ulangi Kuis</button>
+                    <button class="btn-outline" onclick="showPage('refleksi')">Lanjut Refleksi</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- REFLEKSI -->
+        <section id="refleksi" class="page">
+            <div class="page-header">
+                <span class="section-label">REFLEKSI PEMBELAJARAN</span>
+                <h1>Mari Berefleksi</h1>
+                <p>Renungkan apa yang sudah kamu pelajari hari ini.</p>
+            </div>
+
+            <div class="content-container">
+                <div class="content-card">
+                    <h2>🌱 Pertanyaan Refleksi</h2>
+                    <form id="reflectionForm">
+                        <label>Apa hal baru yang kamu pelajari tentang gibah dan tabayyun?</label>
+                        <textarea required placeholder="Tuliskan jawabanmu..."></textarea>
+
+                        <label>Mengapa kita tidak boleh langsung mempercayai informasi yang belum jelas?</label>
+                        <textarea required placeholder="Tuliskan jawabanmu..."></textarea>
+
+                        <label>Bagaimana cara kamu menerapkan tabayyun di lingkungan sekolah?</label>
+                        <textarea required placeholder="Tuliskan jawabanmu..."></textarea>
+
+                        <label>Apa komitmenmu untuk menghindari gibah?</label>
+                        <textarea required placeholder="Tuliskan jawabanmu..."></textarea>
+
+                        <button type="submit" class="btn-primary">
+                            Kirim Refleksi →
+                        </button>
+                    </form>
+                    <div id="reflectionResult"></div>
+                </div>
+
+                <div class="closing-card">
+                    <span>☪</span>
+                    <h2>Jaga Lisan, Jaga Hati, Jaga Ukhuwah</h2>
+                    <p>
+                        Mari menghindari gibah, membiasakan tabayyun,
+                        dan menjaga persaudaraan dalam kehidupan sehari-hari.
+                    </p>
+                    <button class="btn-light" onclick="showPage('home')">
+                        Kembali ke Beranda
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">☪ UKHUWAH</div>
+        <p>Media Pembelajaran Interaktif Pendidikan Agama Islam</p>
+        <p>© 2026 UKHUWAH. Belajar dengan Akhlak, Berkarya dengan Ilmu.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
